@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T14:05:23.311Z",
+  "generatedAt": "2026-11-29T14:10:21.038Z",
   "totalEvents": 26,
   "events": [
     {
@@ -137,7 +137,7 @@
       "path": "brighton-hove-albion-vs-newcastle-united-29-11-26",
       "dateTime": "2026-11-29T14:05:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
@@ -153,7 +153,7 @@
       "path": "sunderland-vs-tottenham-hotspur-29-11-26",
       "dateTime": "2026-11-29T14:05:00+00:00",
       "location": "Stadium of Light",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
