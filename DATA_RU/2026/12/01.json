@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T20:00:13.987Z",
+  "generatedAt": "2026-12-01T20:05:11.491Z",
   "totalEvents": 11,
   "events": [
     {
@@ -137,7 +137,7 @@
       "path": "extremadura-1924-vs-real-betis-01-12-26",
       "dateTime": "2026-12-01T20:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
@@ -153,7 +153,7 @@
       "path": "coventry-city-vs-ipswich-town-01-12-26",
       "dateTime": "2026-12-01T20:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
@@ -169,7 +169,7 @@
       "path": "internazionale-vs-genoa-01-12-26",
       "dateTime": "2026-12-01T20:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "italy-coppa-italia.webp",
