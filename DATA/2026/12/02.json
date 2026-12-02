@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T13:05:10.566Z",
+  "generatedAt": "2026-12-02T13:10:10.332Z",
   "totalEvents": 11,
   "events": [
     {
@@ -57,7 +57,7 @@
       "path": "port-fc-vs-kashima-antlers-02-12-26",
       "dateTime": "2026-12-02T12:15:00+00:00",
       "location": null,
-      "score": "0 - 1",
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
