@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T15:15:11.736Z",
+  "generatedAt": "2026-12-04T15:20:12.140Z",
   "totalEvents": 11,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "alahli-vs-al-faisaly-04-12-26",
       "dateTime": "2026-12-04T15:15:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "saudi-arabia-pro-league.webp",
