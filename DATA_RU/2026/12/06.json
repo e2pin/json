@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T20:00:19.065Z",
+  "generatedAt": "2026-12-06T20:05:21.130Z",
   "totalEvents": 25,
   "events": [
     {
@@ -393,7 +393,7 @@
       "path": "atltico-madrid-vs-real-betis-06-12-26",
       "dateTime": "2026-12-06T20:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "spain-la-liga.webp",
