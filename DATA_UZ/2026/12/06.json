@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T12:00:19.545Z",
+  "generatedAt": "2026-12-06T12:05:18.384Z",
   "totalEvents": 25,
   "events": [
     {
@@ -89,7 +89,7 @@
       "path": "xorazm-vs-bunyodkor-06-12-26",
       "dateTime": "2026-12-06T12:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
