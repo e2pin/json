@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T16:00:17.509Z",
+  "generatedAt": "2026-12-08T16:05:11.617Z",
   "totalEvents": 12,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "al-hussein-vs-al-seeb-08-12-26",
       "dateTime": "2026-12-08T16:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "asia-afc-champions-league-two.webp",
@@ -25,7 +25,7 @@
       "path": "al-gharafa-vs-al-nassr-08-12-26",
       "dateTime": "2026-12-08T16:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
