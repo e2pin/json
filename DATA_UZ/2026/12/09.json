@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T13:45:13.782Z",
+  "generatedAt": "2026-12-09T13:50:12.185Z",
   "totalEvents": 12,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "gol-gohar-vs-muharraq-09-12-26",
       "dateTime": "2026-12-09T13:45:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "asia-afc-champions-league-two.webp",
@@ -25,7 +25,7 @@
       "path": "arkadag-vs-al-jazira-09-12-26",
       "dateTime": "2026-12-09T13:45:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "asia-afc-champions-league-two.webp",
