@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T19:45:20.220Z",
+  "generatedAt": "2026-12-12T19:50:21.096Z",
   "totalEvents": 20,
   "events": [
     {
@@ -265,7 +265,7 @@
       "path": "nice-vs-lens-12-12-26",
       "dateTime": "2026-12-12T19:45:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
@@ -281,7 +281,7 @@
       "path": "como-vs-bologna-12-12-26",
       "dateTime": "2026-12-12T19:45:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "italy-serie-a.webp",
