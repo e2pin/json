@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T08:40:19.963Z",
+  "generatedAt": "2026-12-13T08:57:48.043Z",
   "totalEvents": 23,
   "problematicEventsCount": 0,
   "events": [
     {
-      "categories": "Biathlon",
+      "categories": "Biathlon. The World Cup",
       "title": "Women. Mass start. 12.5 km",
       "path": "women-mass-start-125-km-13-12-26",
       "dateTime": "2026-12-13T11:00:00+00:00",
@@ -73,7 +73,7 @@
       "channel": "Match! Football 2"
     },
     {
-      "categories": "Biathlon",
+      "categories": "Biathlon. The World Cup",
       "title": "Men. Mass start. 15 km",
       "path": "men-mass-start-15-km-13-12-26",
       "dateTime": "2026-12-13T13:25:00+00:00",
