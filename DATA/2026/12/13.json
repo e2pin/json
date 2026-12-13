@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T11:30:16.127Z",
+  "generatedAt": "2026-12-13T11:35:14.929Z",
   "totalEvents": 23,
   "events": [
     {
@@ -25,7 +25,7 @@
       "path": "lazio-vs-roma-13-12-26",
       "dateTime": "2026-12-13T11:30:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "italy-serie-a.webp",
