@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T17:30:08.583Z",
+  "generatedAt": "2026-12-14T17:35:10.027Z",
   "totalEvents": 7,
   "events": [
     {
@@ -41,7 +41,7 @@
       "path": "atalanta-vs-genoa-14-12-26",
       "dateTime": "2026-12-14T17:30:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "italy-serie-a.webp",
