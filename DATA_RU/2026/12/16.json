@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T16:00:13.857Z",
+  "generatedAt": "2026-12-16T16:05:09.130Z",
   "totalEvents": 9,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "psg-vs-mamelodi-sundowns-16-12-26",
       "dateTime": "2026-12-16T16:00:00+00:00",
       "location": "Ahmed bin Ali Stadium",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
@@ -25,7 +25,7 @@
       "path": "alfayha-vs-al-nassr-16-12-26",
       "dateTime": "2026-12-16T16:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "saudi-arabia-pro-league.webp",
