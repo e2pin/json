@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T19:30:10.928Z",
+  "generatedAt": "2026-12-18T19:35:08.382Z",
   "totalEvents": 5,
   "events": [
     {
@@ -41,7 +41,7 @@
       "path": "bayern-mnchen-vs-werder-bremen-18-12-26",
       "dateTime": "2026-12-18T19:30:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
