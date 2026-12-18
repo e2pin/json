@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T17:00:11.003Z",
+  "generatedAt": "2026-12-18T17:05:08.464Z",
   "totalEvents": 5,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "kasmpaa-vs-fenerbahe-18-12-26",
       "dateTime": "2026-12-18T17:00:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
