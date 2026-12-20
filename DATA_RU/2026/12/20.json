@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T16:30:26.920Z",
+  "generatedAt": "2026-12-20T16:35:27.040Z",
   "totalEvents": 22,
   "events": [
     {
@@ -185,7 +185,7 @@
       "path": "arsenal-vs-manchester-united-20-12-26",
       "dateTime": "2026-12-20T16:30:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
@@ -201,7 +201,7 @@
       "path": "union-berlin-vs-hoffenheim-20-12-26",
       "dateTime": "2026-12-20T16:30:00+00:00",
       "location": null,
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
