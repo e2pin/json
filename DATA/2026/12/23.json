@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T22:04:44.488Z",
+  "totalEvents": 3,
+  "problematicEventsCount": 0,
+  "events": [
+    {
+      "categories": "Indonesia - Super League",
+      "title": "Madura United vs Persita",
+      "path": "madura-united-vs-persita-23-12-26",
+      "dateTime": "2026-12-23T08:30:00+00:00",
+      "location": null,
+      "score": null,
+      "team1_img_url": null,
+      "team2_img_url": null,
+      "cat_img_url": "indonesia-super-league.webp",
+      "events": null,
+      "playerId": "live",
+      "dataContent": "",
+      "linkToEvent": "https://www.livesoccertv.com/match/madura-united-vs-persita/yxftq",
+      "status": "upcoming",
+      "channel": "Indosiar"
+    },
+    {
+      "categories": "Indonesia - Super League",
+      "title": "Persib vs Bhayangkara",
+      "path": "persib-vs-bhayangkara-23-12-26",
+      "dateTime": "2026-12-23T12:00:00+00:00",
+      "location": null,
+      "score": null,
+      "team1_img_url": null,
+      "team2_img_url": null,
+      "cat_img_url": "indonesia-super-league.webp",
+      "events": null,
+      "playerId": "live",
+      "dataContent": "",
+      "linkToEvent": "https://www.livesoccertv.com/match/persib-vs-bhayangkara/1updhs",
+      "status": "upcoming",
+      "channel": "Indosiar"
+    },
+    {
+      "categories": "Saudi Arabia - Saudi Super Cup",
+      "title": "Al Nassr vs Al-Ahli",
+      "path": "al-nassr-vs-alahli-23-12-26",
+      "dateTime": "2026-12-23T16:00:00+00:00",
+      "location": null,
+      "score": null,
+      "team1_img_url": null,
+      "team2_img_url": null,
+      "cat_img_url": null,
+      "events": null,
+      "playerId": "270",
+      "dataContent": "",
+      "linkToEvent": "https://www.livesoccertv.com/match/al-ahli-vs-al-nassr/aba4l",
+      "status": "upcoming",
+      "channel": "Setanta Sports 2"
+    }
+  ]
+}
