@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T16:00:04.492Z",
+  "generatedAt": "2026-12-23T16:05:06.669Z",
   "totalEvents": 3,
   "events": [
     {
@@ -41,7 +41,7 @@
       "path": "al-nassr-vs-alahli-23-12-26",
       "dateTime": "2026-12-23T16:00:00+00:00",
       "location": "Jaber Al Ahmad International Stadium",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
