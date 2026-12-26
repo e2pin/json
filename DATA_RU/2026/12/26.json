@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T12:30:05.642Z",
+  "generatedAt": "2026-12-26T12:35:03.366Z",
   "totalEvents": 8,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "aston-villa-vs-leeds-united-26-12-26",
       "dateTime": "2026-12-26T12:30:00+00:00",
       "location": "Villa Park",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
@@ -25,7 +25,7 @@
       "path": "sheffield-united-vs-middlesbrough-26-12-26",
       "dateTime": "2026-12-26T12:30:00+00:00",
       "location": "Bramall Lane",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": null,
