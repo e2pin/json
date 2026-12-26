@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T20:00:06.364Z",
+  "generatedAt": "2026-12-26T20:05:05.759Z",
   "totalEvents": 8,
   "events": [
     {
@@ -121,7 +121,7 @@
       "path": "newcastle-united-vs-manchester-city-26-12-26",
       "dateTime": "2026-12-26T20:00:00+00:00",
       "location": "St. James' Park (Newcastle upon Tyne)",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
