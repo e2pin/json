@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T14:00:03.105Z",
+  "generatedAt": "2026-12-27T14:05:04.217Z",
   "totalEvents": 5,
   "events": [
     {
@@ -9,7 +9,7 @@
       "path": "coventry-city-vs-chelsea-27-12-26",
       "dateTime": "2026-12-27T14:00:00+00:00",
       "location": "Coventry Building Society Arena",
-      "score": null,
+      "score": "0 - 0",
       "team1_img_url": null,
       "team2_img_url": null,
       "cat_img_url": "england-premier-league.webp",
